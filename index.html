@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yenaganti Vamshi Krishna</title>
+<meta name="claude:search" content="Personal portfolio of a software engineer with a dark, animated design: an interactive 3D particle-wave hero, smooth scrolling, a cursor glow, a bento grid of stats, a typing terminal, an experience timeline, a horizontally scrolling project gallery, skill icons, competitive-programming profiles and a contact section. Like the animated developer portfolios built with Three.js and GSAP.">
+<meta name="description" content="Yenaganti Vamshi Krishna — Software Engineer. Production fintech backends in Go, full-stack React apps, LeetCode Knight (top 5%). Open to work, immediate joiner.">
+<meta name="theme-color" content="#09090b">
+<meta property="og:title" content="Yenaganti Vamshi Krishna — Software Engineer">
+<meta property="og:description" content="Go & Node.js backends, React full-stack apps, LeetCode Knight (top 5%). Open to work.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2309090b'/%3E%3Ctext x='30' y='44' font-family='Arial' font-weight='900' font-size='32' fill='white' text-anchor='middle'%3EV%3C/text%3E%3Ccircle cx='50' cy='42' r='5' fill='%23ff2e4d'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Loader -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="ld-top"><span>Vamshi Krishna</span><span>Portfolio © 2026</span></div>
+  <div class="ld-count"><span id="ldc">0</span>%</div>
+  <div class="ld-bar"><i id="ldb"></i></div>
+</div>
+
+<!-- Cursor -->
+<div class="cursor" id="cur" aria-hidden="true"></div>
+<div class="ring" id="ring" aria-hidden="true"></div>
+<div class="spot" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <a class="logo" href="#top" data-magnetic>YVK<b>.</b></a>
+  <nav class="links" id="links" aria-label="Main">
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#coding">Coding</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="pill nav-cv" href="https://drive.google.com/file/d/1vCz7ueogjk3DbKE0X0w6hK6guISlMBd7/view?usp=drivesdk" target="_blank" rel="noopener" data-magnetic>Résumé ↗</a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="links"><i></i><i></i></button>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="top">
+  <canvas id="gl" aria-hidden="true"></canvas>
+  <div class="hero-in">
+    <div class="status" data-hero><span class="live"></span>Open to work · Immediate joiner</div>
+    <h1 class="name" aria-label="Yenaganti Vamshi Krishna">
+      <span class="line"><span class="word" data-split>Yenaganti</span></span>
+      <span class="line"><span class="word" data-split>Vamshi</span> <span class="word red" data-split>Krishna</span></span>
+    </h1>
+    <p class="roles" data-hero>I'm a <span class="scramble" id="scramble">Software Engineer</span></p>
+    <p class="intro" data-hero>I build reliable backends and full-stack products. At <b>KreditBee</b> my code ran real loan journeys in production: verifying borrowers, processing applications in bulk and protecting their financial data. I'm also a <b>LeetCode Knight</b>, ranked in the top 5% worldwide.</p>
+    <div class="cta" data-hero>
+      <a class="btn primary" href="#projects" data-magnetic><span>See my work</span><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+      <a class="btn ghost" href="#contact" data-magnetic><span>Get in touch</span></a>
+    </div>
+  </div>
+  <div class="hero-foot" data-hero>
+    <div class="socials">
+      <a href="https://github.com/Vamshi220325" target="_blank" rel="noopener" aria-label="GitHub" data-magnetic><svg viewBox="0 0 24 24"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5Z"/></svg></a>
+      <a href="https://www.linkedin.com/in/vamshi822/" target="_blank" rel="noopener" aria-label="LinkedIn" data-magnetic><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4v11H3v-11Zm6.5 0h3.8v1.5h.1c.5-1 1.8-1.9 3.7-1.9 4 0 4.7 2.6 4.7 6v6.4h-4v-5.7c0-1.4 0-3.1-1.9-3.1s-2.2 1.5-2.2 3v5.8h-4v-11Z"/></svg></a>
+      <a href="https://leetcode.com/u/vamshii_2208/" target="_blank" rel="noopener" aria-label="LeetCode" data-magnetic><svg viewBox="0 0 24 24"><path d="M13.5 2.3a1.4 1.4 0 0 1 2 2L9.2 10.6a2 2 0 0 0 0 2.8l4.4 4.4a2 2 0 0 0 2.8 0l2-2a1.4 1.4 0 1 1 2 2l-2 2a4.8 4.8 0 0 1-6.8 0l-4.4-4.4a4.8 4.8 0 0 1 0-6.8Zm-2.9 9h9a1.4 1.4 0 1 1 0 2.8h-9a1.4 1.4 0 1 1 0-2.8Z"/></svg></a>
+    </div>
+    <div class="scroll-cue"><span>Scroll</span><i></i></div>
+    <div class="loc">India · open to remote</div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true">
+  <div class="mq-row"><div class="mq-track" id="mq1"></div></div>
+  <div class="mq-row rev"><div class="mq-track" id="mq2"></div></div>
+</div>
+
+<!-- ABOUT -->
+<section class="sec" id="about">
+  <div class="label" data-reveal><span>01</span> About</div>
+  <h2 class="about-h" data-reveal>I write code that <em>holds up in production.</em></h2>
+  <p class="big-text" id="bigtext">From backend services that move <em>real loans</em> to apps that sync in <em>real time</em>, I build software that survives the edge cases. I bring <em>backend depth</em>, <em>full-stack range</em> and a competitive programmer's instinct for the fastest correct answer.</p>
+
+  <div class="bento">
+    <div class="card photo" data-tilt data-reveal>
+      <img src="assets/vamshi.jpg" alt="Portrait of Yenaganti Vamshi Krishna" width="880" height="1100" loading="lazy">
+      <div class="photo-tag"><b>Vamshi Krishna</b><span>Software Engineer · NIT Warangal</span></div>
+    </div>
+
+    <div class="card stat s1 intern glow" data-reveal>
+      <span class="k"><span class="live"></span>Interned at</span>
+      <b class="co-name">KreditBee</b>
+      <span>Software Engineer Intern · Jul – Dec 2026. Shipped production backend for a digital lending platform.</span>
+    </div>
+    <div class="card stat s2 glow" data-reveal>
+      <b><span data-count="1000">0</span>+</b>
+      <span>DSA problems solved across LeetCode, CodeChef and GFG</span>
+    </div>
+
+    <div class="card stat s3 accent glow" data-reveal>
+      <b><small>Top</small><span data-count="5">0</span>%</b>
+      <span>worldwide on LeetCode · Knight · max rating 1875</span>
+    </div>
+
+    <div class="card term glow" data-reveal>
+      <div class="term-bar"><i></i><i></i><i></i><span>~/vamshi — zsh</span></div>
+      <pre class="term-body" id="term"></pre>
+    </div>
+
+    <div class="card edu glow" data-reveal>
+      <span class="k">Education</span>
+      <b>NIT Warangal</b>
+      <span>B.Tech · 2022 – 2026</span>
+      <span class="muted">DSA, OOP, DBMS, Algorithms, Operating Systems, Software Engineering</span>
+    </div>
+
+    <div class="card learn glow" data-reveal>
+      <div><span class="k"><span class="live"></span>Currently learning</span>
+      <b>AI &amp; LLM apps</b></div>
+      <div class="chips"><span>LLMs</span><span>RAG</span><span>LangChain</span><span>LangGraph</span><span>Agentic AI</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="sec" id="experience">
+  <div class="label" data-reveal><span>02</span> Experience</div>
+  <div class="exp-head">
+    <h2 class="h2" data-reveal>Where I've shipped code</h2>
+    <p class="muted" data-reveal>Real users, real money, real production traffic. Here's what I owned and why it mattered.</p>
+  </div>
+  <div class="timeline">
+    <div class="tl-line"><i id="tlfill"></i></div>
+    <article class="job" data-reveal>
+      <span class="tl-dot"></span>
+      <div class="job-head">
+        <div><h3>Software Engineer Intern</h3><p class="co">KreditBee <span>· Digital lending, fintech</span></p></div>
+        <span class="date">Jul 2026 – Dec 2026</span>
+      </div>
+      <p class="job-sum">I worked on the backend behind KreditBee's loans: the systems that take a borrower from application to verification to approval. My work went to production and was used by real customers and operations teams.</p>
+
+      <div class="impact">
+        <div><b>3</b><span>loan products running on my services</span></div>
+        <div><b>50+</b><span>verification calls a day through my integration</span></div>
+        <div><b>500+</b><span>leads handled in a single upload</span></div>
+        <div><b>~30%</b><span>less manual ops work, potentially</span></div>
+      </div>
+
+      <div class="wins">
+        <div class="win">
+          <h4>Built the backend for three loan products</h4>
+          <p>I designed and shipped Go services behind <b>Business Loans, Loan Against Property and Two-Wheeler Loans</b>. They apply each product's eligibility and business rules to every application, and the rules can be configured without code changes.</p>
+        </div>
+        <div class="win">
+          <h4>Put phone verification inside the loan flow</h4>
+          <p>I integrated <b>Exotel telecalling</b>, so agents call a borrower directly from the application. Each recording is attached to that customer's verification record automatically, with no manual matching, across <b>50+ calls a day</b>.</p>
+        </div>
+        <div class="win">
+          <h4>Turned hours of manual work into one upload</h4>
+          <p>I built a <b>bulk-processing system</b> for reopening leads. The ops team uploads 500+ leads at once, every row is validated and processed on its own with live progress, and one bad record never blocks the rest.</p>
+        </div>
+        <div class="win">
+          <h4>Made every loan traceable and secure</h4>
+          <p>I added <b>audit history</b> for lead stages and vehicle details, so anyone can see what changed and when. I helped block duplicate bank accounts and launch top-up loans, and <b>masked PAN and bank numbers</b> with server-side validation.</p>
+        </div>
+        <div class="win">
+          <h4>Owned it in production on AWS</h4>
+          <p>I deployed, monitored and debugged live services with <b>AWS EC2, S3, Lambda and CloudWatch</b>, tracing production issues to the root cause.</p>
+        </div>
+      </div>
+      <div class="chips"><span>Go</span><span>REST APIs</span><span>AWS</span><span>CloudWatch</span><span>Exotel</span><span>SQL</span><span>Data security</span></div>
+    </article>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="projects" id="projects">
+  <div class="pj-pin">
+    <div class="pj-track" id="pjtrack">
+      <div class="pj-intro">
+        <div class="label"><span>03</span> Projects</div>
+        <h2 class="h2">Things I've <em>built &amp; shipped</em></h2>
+        <p class="muted">Full-stack apps, designed, coded and deployed end to end. Three are live: try them.</p>
+        <div class="pj-hint"><span>Scroll</span><i></i></div>
+      </div>
+      <!-- cards injected by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="sec" id="skills">
+  <div class="label" data-reveal><span>04</span> Skills</div>
+  <h2 class="h2" data-reveal>My toolkit</h2>
+  <div class="skills" id="skillgrid"></div>
+</section>
+
+<!-- CODING -->
+<section class="sec" id="coding">
+  <div class="label" data-reveal><span>05</span> Competitive programming</div>
+  <h2 class="h2" data-reveal>Algorithms are my daily workout</h2>
+  <div class="cp">
+    <a class="card cp-card glow" href="https://leetcode.com/u/vamshii_2208/" target="_blank" rel="noopener" data-reveal>
+      <div class="cp-top"><span>LeetCode</span><span class="arrow">↗</span></div>
+      <div class="ring-wrap">
+        <svg viewBox="0 0 120 120" class="ring-svg"><circle cx="60" cy="60" r="52"/><circle cx="60" cy="60" r="52" class="prog" id="lcring"/></svg>
+        <div class="ring-in"><b data-count="1875">0</b><span>max rating</span></div>
+      </div>
+      <p><b>Knight</b> badge · top 5% globally</p>
+    </a>
+    <a class="card cp-card glow" href="https://www.codechef.com/users/vamshi_00722" target="_blank" rel="noopener" data-reveal>
+      <div class="cp-top"><span>CodeChef</span><span class="arrow">↗</span></div>
+      <div class="stars" aria-label="3 out of 5 stars">★★★<i>★★</i></div>
+      <b class="cp-num" data-count="1630">0</b>
+      <p><b>3-star</b> · max rating 1630</p>
+    </a>
+    <a class="card cp-card glow" href="https://codolio.com/profile/Vamshi22" target="_blank" rel="noopener" data-reveal>
+      <div class="cp-top"><span>All platforms · Codolio</span><span class="arrow">↗</span></div>
+      <div class="bars" aria-hidden="true"><i style="--h:40%"></i><i style="--h:65%"></i><i style="--h:50%"></i><i style="--h:85%"></i><i style="--h:70%"></i><i style="--h:100%"></i><i style="--h:80%"></i></div>
+      <b class="cp-num"><span data-count="1000">0</span>+</b>
+      <p>problems solved across <b>LeetCode, CodeChef &amp; GFG</b></p>
+    </a>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="label" data-reveal><span>06</span> Contact</div>
+  <h2 class="huge" data-reveal>Let's build<br>something <em>great.</em></h2>
+  <p class="muted c-sub" data-reveal>Hiring a software engineer? I can join immediately and I reply within a day.</p>
+  <div class="c-row" data-reveal>
+    <a class="mail" id="mail" href="mailto:yenaganti.vamshi007@gmail.com" data-magnetic>yenaganti.vamshi007@gmail.com</a>
+    <button class="btn primary" id="copy" type="button" data-magnetic><span id="copytxt">Copy email</span></button>
+  </div>
+  <div class="c-links" data-reveal>
+    <a href="https://www.linkedin.com/in/vamshi822/" target="_blank" rel="noopener">LinkedIn ↗</a>
+    <a href="https://github.com/Vamshi220325" target="_blank" rel="noopener">GitHub ↗</a>
+    <a href="https://leetcode.com/u/vamshii_2208/" target="_blank" rel="noopener">LeetCode ↗</a>
+    <a href="https://drive.google.com/file/d/1vCz7ueogjk3DbKE0X0w6hK6guISlMBd7/view?usp=drivesdk" target="_blank" rel="noopener">Résumé ↗</a>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <span>© <span id="yr">2026</span> Yenaganti Vamshi Krishna</span>
+  <a href="#top">Back to top ↑</a>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="js/hero3d.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
